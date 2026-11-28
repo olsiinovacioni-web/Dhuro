@@ -95,17 +95,7 @@ export default function Home() {
           <div style={{ display: 'flex', gap: 12, margin: '14px 16px 0' }}>
             <div onClick={() => setTab('humanitare')} style={{ flex: 1, background: 'white', borderRadius: 16, padding: 18, cursor: 'pointer' }}>
               <div style={{ background: '#FFF3D6', width: 36, height: 36, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>🤝</div>
-              <b style={{ display: 'block', marginTop: 12 }}>Helping Hands</b><p style={{ margin: '6px 0 0', fontSize: 13, color: '#777', lineHeight: 1.5 }}>Offer a smile or request help from neighbors nearby.</p>
-            </div>
-            <div style={{ flex: 1, background: '#DCE5D5', borderRadius: 16, padding: 18 }}>
-              <div style={{ background: 'white', width: 36, height: 36, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>📅</div>
-              <b style={{ display: 'block', marginTop: 12, color: 'white' }}>Local Events</b><p style={{ margin: '6px 0 0', fontSize: 13, color: 'white', lineHeight: 1.5 }}>Block parties, ditëlindje, takime komuniteti.</p>
-            </div>
-            <div style={{ flex: 1, background: '#E87F2E', borderRadius: 16, padding: 18 }}>
-              <div style={{ background: '#FFC9A0', width: 36, height: 36, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>📍</div>
-              <b style={{ display: 'block', marginTop: 12, color: 'white' }}>Local Gems</b><p style={{ margin: '6px 0 0', fontSize: 13, color: 'white', lineHeight: 1.5 }}>Discover neighbors dhe njerëzit më mirë në lagjen tënde.</p>
-            </div>
-          </div>
+ 
         </>
       )}
 
@@ -162,7 +152,26 @@ export default function Home() {
           </div>
         )}
       </div>
-
+        <div style={{ display: 'flex', gap:12, margin: '14px 16px 0' }}>
+          <div style={{ flex:1, background: '#fff', borderRadius: 18, padding: 16, textAlign:'center' }}>
+            <div style={{ fontSize: 26 }}>🤝</div>
+            <div style={{ fontWeight: 800, marginTop: 8 }}>Helping Hands</div>
+            <div style={{ color:'#6b7280', fontSize: 13, marginTop: 4 }}>Neighbours helping neighbours with daily needs</div>
+            <button style={{ marginTop: 12, background:'#10b981', color:'#fff', border:'none', padding:'8px 14px', borderRadius: 999, fontWeight: 700 }}>Explore</button>
+          </div>
+          <div style={{ flex:1, background: '#fff', borderRadius: 18, padding: 16, textAlign:'center' }}>
+            <div style={{ fontSize: 26 }}>🎉</div>
+            <div style={{ fontWeight: 800, marginTop: 8 }}>Local Events</div>
+            <div style={{ color:'#6b7280', fontSize: 13, marginTop: 4 }}>Find gatherings, workshops and community fun</div>
+            <button style={{ marginTop: 12, background:'#f97316', color:'#fff', border:'none', padding:'8px 14px', borderRadius: 999, fontWeight: 700 }}>Explore</button>
+          </div>
+          <div style={{ flex:1, background: '#fff', borderRadius: 18, padding: 16, textAlign:'center' }}>
+            <div style={{ fontSize: 26 }}>💎</div>
+            <div style={{ fontWeight: 800, marginTop: 8 }}>Local Gems</div>
+            <div style={{ color:'#6b7280', fontSize: 13, marginTop: 4 }}>Discover hidden spots and local favourites</div>
+            <button style={{ marginTop: 12, background:'#a855f7', color:'#fff', border:'none', padding:'8px 14px', borderRadius: 999, fontWeight: 700 }}>Explore</button>
+          </div>
+        </div>
       {showModal && (
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,.6)', zIndex: 50, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }}>
           <div style={{ background: 'white', width: '100%', maxWidth: 480, borderRadius: 20, padding: 20 }}>
